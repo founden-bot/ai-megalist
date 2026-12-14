@@ -914,6 +914,7 @@ For developers building on top of models.
 | [Vectoree](https://vectoree.ai) | OpenAI-compatible gateway plus auth, Postgres and object storage |
 | [Giky API](https://gikyapi.com/) | Prepaid text- and image-to-video jobs with asynchronous REST polling and public model pricing |
 | [Atlara](https://atlara.ai) | Local-first OpenAI-compatible API; open models on your computer, cloud models on one key |
+| [GenMagic](https://genmagic.co/pay-as-you-go-ai-api) | Unified pay-as-you-go API, MCP server & studio for 460+ AI video, image & Lyria 3 music models |
 
 <sub>[⤴ back to top](#top)</sub>
 
