@@ -4722,3 +4722,15 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-07
+- name: GenMagic
+  url: https://genmagic.co/pay-as-you-go-ai-api
+  cluster: build
+  category: model-apis
+  best_for: Unified pay-as-you-go API, MCP server, and studio for 460+ AI video (Veo 3.1, Seedance 2.5, Wan 3.0, Runway Gen-4.5), image (FLUX 3.1, GPT Image 2.6), and Google Lyria 3 music models
+  tags:
+    - paid
+    - api
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-14
